@@ -1,66 +1,169 @@
-# Olá! Me chamo Guilherme Freitas 👋
+# Guilherme Alberto Silva de Freitas 👋
 
-Sou estudante de **Desenvolvimento de Sistemas** pelo **Porto Digital | ETE** (Olinda/PE) e busco uma oportunidade de **estágio na área de desenvolvimento de software**. Tenho foco em programação Full-Stack, resolução de problemas e construção de soluções inovadoras aliadas à Inteligência Artificial.
+### Técnico em Desenvolvimento de Sistemas | Estudante de Tecnologia
 
----
+📍 Olinda, Pernambuco — Brasil
 
-### 🚀 Sobre mim
-- 🎓 Cursando Técnico em Desenvolvimento de Sistemas (conclusão em Dez/2026).
-- 💻 Experiência prática no desenvolvimento e integração de aplicações **Front-end e Back-end** (como o *Projeto ENS+*, realizado junto à Embraer e Cesar School).
-- 🤖 Entusiasta de **Inteligência Artificial**, engenharia de prompts e estruturação de dados.
-- 🔒 Atento às boas práticas de **Segurança da Informação** e proteção de dados.
-- 🤝 Forte vivência em trabalho em equipe, comunicação, organização e apresentações em formato *pitch*.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-75466D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilhermealbertosf)
+[![GitHub](https://img.shields.io/badge/GitHub-352044?style=for-the-badge&logo=github&logoColor=white)](https://github.com/guilhermealbertosf)
+[![Email](https://img.shields.io/badge/Email-C47C9D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gmightasf@gmail.com)
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+## 👨‍💻 Sobre mim
 
-**Linguagens & Web**
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![Python](https://shields.io)
+Sou estudante do curso Técnico em Desenvolvimento de Sistemas pelo **Porto Digital | Escola Técnica Estadual (ETE)**, com conclusão prevista para dezembro de 2026.
 
-**Banco de Dados, Design & Versionamento**
-![Database](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![Figma](https://shields.io)
+Tenho conhecimentos em programação, desenvolvimento Full-stack, bancos de dados, fundamentos de Inteligência Artificial e segurança da informação.
+
+Durante minha formação, participei de projetos e capacitações que me proporcionaram experiências com desenvolvimento de soluções, integração entre Front-end e Back-end, ferramentas digitais e trabalho em equipe.
+
+Também possuo experiências em atividades de monitoria, planejamento e execução de projetos educacionais.
+
+🎯 **Objetivo profissional:** conquistar uma oportunidade de estágio na área de desenvolvimento de software.
 
 ---
 
-### 📚 Formação Complementar e Destaques
-- **Programação Full-Stack** – Embraer & Cesar School
-- **Inclusão Produtiva e Preparação para o Mercado** – Instituto Localiza & Cesar School
-- **Fundamentos de IA para o Mercado de Trabalho** – Estudonauta
-- **Segurança da Informação** – Estudonauta
-- **Monitoria Acadêmica e de Transição** – Porto Digital | ETE (Liderança de projetos, comunicação e didática)
+## 🛠️ Tecnologias e ferramentas
+
+### Linguagens e desenvolvimento
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### Ferramentas e tecnologias
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+**Outros conhecimentos:**
+- Bancos de dados.
+- Fundamentos de Inteligência Artificial.
+- Segurança da Informação.
+- Fundamentos de Design.
+- Letramento Digital.
 
 ---
 
-### 📊 Estatísticas do GitHub
+## 🚀 Experiência em projetos
 
-![Estatísticas do GitHub](https://vercel.app)
-![Linguagens mais usadas](https://vercel.app)
+### Projeto ENS+ | Programação Full-stack
+
+**Embraer e Cesar School — Recife, PE**
+
+Durante a formação em Programação Full-stack, trabalhei no desenvolvimento e na integração dos dois lados do projeto ENS+.
+
+- Desenvolvimento Front-end e Back-end.
+- Utilização de HTML, CSS, JavaScript e Python.
+- Trabalho com banco de dados.
+- Preparação e apresentação da solução em formato de pitch de cinco minutos.
 
 ---
 
-### 📫 Como me encontrar
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Gmail](https://shields.io)](mailto:gmightasf@gmail.com)
+## 🎓 Formação acadêmica
 
+**Técnico em Desenvolvimento de Sistemas**
 
-<!--
-**guilhermealbertosf/guilhermealbertosf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Porto Digital | Escola Técnica Estadual (ETE)
 
-Here are some ideas to get you started:
+- Conclusão prevista: dezembro de 2026.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📚 Cursos e especializações
+
+### Inclusão Produtiva e Preparação para o Mercado
+**Instituto Localiza e Cesar School — Recife, PE**
+
+- Letramento Digital.
+- Fundamentos de Inteligência Artificial.
+- Git e GitHub.
+- Fundamentos de Design e ferramentas como Figma.
+- Desenvolvimento de ideias inovadoras.
+- Definição de problemas, pesquisa e avaliação de soluções.
+- Trabalho em equipe e apresentação de projetos em formato de pitch.
+
+### Programação Full-stack
+**Embraer e Cesar School — Recife, PE**
+
+- Desenvolvimento e integração de Front-end e Back-end.
+- HTML, CSS, JavaScript, Python e banco de dados.
+
+### Fundamentos de IA para o Mercado de Trabalho
+**Estudonauta**
+
+- Síntese, refinamento e estruturação de dados com apoio da Inteligência Artificial.
+- Elaboração de prompts para obtenção de resultados precisos.
+
+### Segurança da Informação
+**Estudonauta**
+
+- Boas práticas, ferramentas e políticas de proteção de dados contra acessos não autorizados.
+
+### Administração
+**Uninovo e Facottur — Olinda, PE**
+
+- Planejamento, organização e controle de recursos.
+- Pensamento crítico e estratégico.
+- Gestão do tempo e cumprimento de prazos.
+
+---
+
+## 💼 Experiências
+
+### Monitoria de Português
+**Porto Digital | ETE — 2026**
+
+Desenvolvi atividades voltadas ao reforço da aprendizagem dos estudantes, à preparação para avaliações internas e externas e ao aprimoramento das habilidades de interpretação textual, gramática e produção de redação.
+
+**Atividades realizadas:**
+- Aulas da disciplina e reuniões de planejamento.
+- Pesquisas de conteúdos relevantes para o ENEM e outros vestibulares.
+- Elaboração e adaptação de slides.
+- Criação de materiais didáticos.
+- Desenvolvimento de testes e exercícios contextualizados.
+
+### Monitoria de Transição
+**Porto Digital | ETE — 2025**
+
+Apoiei estudantes na transição e adaptação ao Ensino Médio, acolhendo e orientando diante dos desafios dessa fase.
+
+**Projetos idealizados e executados:**
+
+- **Calendário de atividades:** painel de organização afixado nas salas.
+- **Reciclar para Avançar:** projeto de conscientização e implantação de pontos de coleta de recicláveis nos corredores.
+- **Setembro que Acolhe:** criação de painel interativo, organização de palestra temática e criação do design de brindes.
+
+---
+
+## 🤝 Competências
+
+- Planejamento e organização.
+- Pensamento crítico e estratégico.
+- Gestão do tempo.
+- Trabalho em equipe.
+- Desenvolvimento de ideias inovadoras.
+- Pesquisa e avaliação de soluções.
+- Comunicação e apresentação de projetos.
+- Organização e estruturação de informações.
+
+---
+
+## 📫 Vamos nos conectar?
+
+Estou em busca de uma oportunidade de estágio na área de desenvolvimento de software e aberto a compartilhar conhecimentos, participar de projetos e ampliar minhas experiências na tecnologia.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se_comigo-75466D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilhermealbertosf)
+
+[![Email](https://img.shields.io/badge/Email-Entre_em_contato-C47C9D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gmightasf@gmail.com)
+
+---
+
+<div align="center">
+
+*Transformando conhecimento em aprendizado e experiências em oportunidades.*
+
+</div>
