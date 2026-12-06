@@ -5,7 +5,7 @@
 📍 Olinda, Pernambuco — Brasil
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-75466D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilhermealbertosf)
-[![GitHub](https://img.shields.io/badge/GitHub-352044?style=for-the-badge&logo=github&logoColor=white)](https://github.com/guilhermealbertosf)
+[![GitHub](https://img.shields.io/badge/GitHub-352044?style=for-the-badge&logo=github&logoColor=white)](https://guilhermealbertosf.github.io/gui/)
 [![Email](https://img.shields.io/badge/Email-C47C9D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gmightasf@gmail.com)
 
 ---
