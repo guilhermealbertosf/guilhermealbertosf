@@ -1,6 +1,6 @@
-# Guilherme Alberto Silva de Freitas 👋
+# Guilherme Alberto Silva de Freitas
 
-### Técnico em Desenvolvimento de Sistemas | Estudante de Tecnologia
+### Systems Developer @etepd | Full Stack | HTML5 | CSS3 | JavaScript | Python | BD
 
 📍 Olinda, Pernambuco — Brasil
 
